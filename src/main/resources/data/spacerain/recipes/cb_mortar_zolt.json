@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+
+	"ingredients": [
+		{
+			"item": "spacerain:cobalt_mortar"
+		},
+		{
+			"item": "spacerain:astral_solarfield"
+		}
+	],
+	"result": {
+		"item": "spacerain:raw_zoltan",
+		"count": 1
+	},
+	"show_notification": true
+}

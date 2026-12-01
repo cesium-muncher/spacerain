@@ -32,7 +32,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "spacerain:stellar_ink",
-      "text": "$(k)the men who ask lie fake despairing truths$(). $(k)this ink takes $()$(#f00)1 hour $(k)off of your lifespan$()."
+      "text": "$(k)the men who ask lie fake despairing truths$(). $(k)this ink takes $()$(#f00)1 hour $(k)$(#000)off of your lifespan$()."
     }
   ]
 }

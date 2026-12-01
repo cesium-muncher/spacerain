@@ -15,6 +15,8 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
@@ -29,6 +31,7 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.dimension.DimensionType;
+import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
@@ -42,6 +45,7 @@ import ssd.curve.spacerain.item.ModItems;
 import ssd.curve.spacerain.sound.ModSounds;
 import ssd.curve.spacerain.util.GradualCraterGenerator;
 import ssd.curve.spacerain.util.MeteorImpactCraterManager;
+import ssd.curve.spacerain.util.ModDamageSources;
 import ssd.curve.spacerain.util.SupernovaManager;
 import team.lodestar.lodestone.registry.common.particle.LodestoneParticleRegistry;
 import team.lodestar.lodestone.systems.easing.Easing;
@@ -51,6 +55,7 @@ import team.lodestar.lodestone.systems.particle.data.color.ColorParticleData;
 import team.lodestar.lodestone.systems.particle.data.spin.SpinParticleData;
 
 import java.awt.*;
+import java.util.List;
 import java.util.concurrent.Callable;
 
 public class StarBlockEntity extends BlockEntity {
@@ -233,7 +238,9 @@ public class StarBlockEntity extends BlockEntity {
             if (pLevel.dimension() == Level.NETHER) {
                 ItemEntity star = new ItemEntity(pLevel, pPos.getX(), pPos.getY(), pPos.getZ(), new ItemStack(Items.NETHER_STAR));
                 star.setDefaultPickUpDelay();
-
+                star.setInvulnerable(true);
+                star.setUnlimitedLifetime();
+                SupernovaManager.giveadvancementnether(pLevel, pPos, 50);
                 pLevel.addFreshEntity(star);
             }
 
@@ -257,7 +264,20 @@ public class StarBlockEntity extends BlockEntity {
         }
 
 
+        List<Entity> nearbymobs =  level.getEntities(null, AABB.ofSize(pPos.getCenter(), 15, 15, 15));
 
+        for (Entity mob : nearbymobs) {
+            if (mob instanceof LivingEntity) {
+                double distance = mob.position().distanceTo(pPos.getCenter());
+
+                if (distance < 3) {
+                    if (temperature > 45000) {
+                        mob.setSecondsOnFire(4);
+                        mob.hurt(ModDamageSources.causeDmg(pLevel, null, ModDamageSources.MELTED), Math.min(temperature/25000, 10));
+                    }
+                }
+            }
+        }
 
 
 

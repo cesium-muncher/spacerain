@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"#": {
+			"item": "minecraft:bone_block"
+		},
+		"X": {
+			"item": "spacerain:tantalum_hafnium_carbide_powder"
+		}
+	},
+	"pattern": [
+		"XXX",
+		"X#X",
+		"XXX"
+	],
+	"result": {
+		"item": "minecraft:ancient_debris"
+	},
+	"show_notification": true
+}

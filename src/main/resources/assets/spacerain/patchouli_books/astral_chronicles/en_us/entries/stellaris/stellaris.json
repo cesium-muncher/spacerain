@@ -1,0 +1,24 @@
+{
+  "name": "The ritual of Stellaris",
+  "icon": "spacerain:scroll_stellaris",
+  "category": "spacerain:stellaris",
+  "advancement": "spacerain:stellarscroll",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:scroll_stellaris",
+      "title": "Stellaris",
+      "text": "Upon casting the Scroll of Stellaris, a Red Magma-like block will appear called Stellar Blight. This block will randomly eat any nearby blocks, converting them into more Blight."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:stellar_blight",
+      "text": "Stellar Blight has two weaknesses. Being seperated, and the Cold. Meteors, Physics objects, or floating blocks will allow you to harness the power of Stellaris safely. Oceans, or generally Cold biomes will kill stellaris as it tries to spread."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:stellar_jewel_ore",
+      "text": "When stellar blight attempts to convert Astral Jewel Ore, it fails, and instead converts it to Stellar Jewel Ore. Mining it drops Stellar Jewels and Stellar Sigils."
+    }
+  ]
+}

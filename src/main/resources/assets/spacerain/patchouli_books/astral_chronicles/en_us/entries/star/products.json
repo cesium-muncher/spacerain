@@ -1,0 +1,24 @@
+{
+  "name": "Evil and its Products",
+  "icon": "spacerain:awakened_sigil",
+  "category": "spacerain:star",
+  "advancement": "spacerain:awake",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:exotic_elements",
+      "title": "Evil",
+      "text": "When exotic elements are put within stars, they turn into Heavy Elements, but they also increase the star's Evil Percentage."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:awakened_sigil",
+      "text": "Awakened sigils are a critical item for many Evil Scrolls. Clicking a star with a Fallen Sigil will consume 10 evil, and convert it to an Awakened Sigil."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:hateful_ink",
+      "text": "Hateful Ink is a necessary requirement for scribing Evil Scrolls. Clicking a star with Refined Ink will consume 10 evil, and convert it to Hateful Ink."
+    }
+  ]
+}

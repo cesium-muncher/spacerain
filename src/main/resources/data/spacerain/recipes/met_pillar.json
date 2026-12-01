@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"X": {
+			"item": "spacerain:meteorite_block"
+		}
+	},
+	"pattern": [
+		"X",
+		"X"
+	],
+	"result": {
+		"item": "spacerain:meteorite_pillar",
+		"count": 2
+	},
+	"show_notification": true
+}

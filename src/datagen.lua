@@ -178,6 +178,9 @@ end
 -- models
 basicblockmodelgen("meteorite_cobble")
 basicblockmodelgen("meteorite_block")
+basicblockmodelgen("meteorite_bricks")
+basicblockmodelgen("smooth_meteorite")
+basicblockmodelgen("chiseled_meteorite")
 basicblockmodelgen("molten_meteorite_block")
 basicblockmodelgen("frigid_meteorite_block")
 
@@ -195,6 +198,8 @@ basicblockmodelgen("stellar_jewel_ore")
 basicblockmodelgen("stellar_blight")
 
 basicblockmodelgen("meteor_spawner_block")
+basicblockmodelgen("nether_meteor_dungeon_block")
+basicblockmodelgen("end_meteor_dungeon_block")
 --basicblockmodelgen("star")
 
 basicblockmodelgen("solarfield")
@@ -202,6 +207,8 @@ basicblockmodelgen("shimmering_solarfield")
 basicblockmodelgen("glowing_solarfield")
 basicblockmodelgen("blazing_solarfield")
 basicblockmodelgen("astral_solarfield")
+
+
 
 basicblockmodelgen("solarbed")
 
@@ -226,6 +233,9 @@ basicitemgen("patch_book_model")
 basicitemgen("beryllium_powder")
 basicitemgen("silicon_powder")
 basicitemgen("carbon_powder")
+basicitemgen("raw_zoltan")
+basicitemgen("tantalum_hafnium_carbide_powder")
+--basicitemgen("netherlike_powder")
 basicitemgen("cobalt_mortar")
 
 basicitemgen("solar_tongs")
@@ -294,6 +304,10 @@ meteoricoresmeltrecipe("emerald", "emerald", 16)
 
 meteoricblocklootgen("meteorite_cobble")
 meteoricblocklootgen("meteorite_block")
+meteoricblocklootgen("meteorite_bricks")
+meteoricblocklootgen("smooth_meteorite")
+meteoricblocklootgen("chiseled_meteorite")
+meteoricblocklootgen("meteorite_pillar")
 meteoricblocklootgen("molten_meteorite_block")
 meteoricblocklootgen("frigid_meteorite_block")
 
@@ -320,7 +334,11 @@ setuptag("needs_stone_tool", {
     "spacerain:molten_meteorite_block",
     "spacerain:frigid_meteorite_block",
     "spacerain:meteorite_cobble",
-    "spacerain:stellar_blight"
+    "spacerain:stellar_blight",
+    "spacerain:meteorite_pillar",
+    "spacerain:meteorite_bricks",
+    "spacerain:smooth_meteorite",
+    "spacerain:chiseled_meteorite"
 })
 setuptag("needs_iron_tool", {
     "spacerain:meteoric_gold_ore",
@@ -328,7 +346,15 @@ setuptag("needs_iron_tool", {
     "spacerain:meteoric_redstone_ore",
     "spacerain:meteoric_lapis_ore",
     "spacerain:meteoric_emerald_ore",
-    "spacerain:astral_altar"
+    "spacerain:astral_altar",
+    "spacerain:nether_meteor_dungeon_block",
+    "spacerain:end_meteor_dungeon_block"
+})
+setuptag("wither_immune", {
+    "spacerain:solarbed"
+})
+setuptag("dragon_immune", {
+    "spacerain:solarbed"
 })
 setuptag("needs_diamond_tool", {
     "spacerain:astral_jewel_ore",
@@ -356,6 +382,12 @@ setuptag("/mineable/pickaxe", {
     "spacerain:glowing_solarfield",
     "spacerain:blazing_solarfield",
     "spacerain:astral_solarfield",
+    "spacerain:meteorite_pillar",
+    "spacerain:meteorite_bricks",
+    "spacerain:smooth_meteorite",
+    "spacerain:chiseled_meteorite",
+    "spacerain:nether_meteor_dungeon_block",
+    "spacerain:end_meteor_dungeon_block"
 })
 
 meteoricblocklootgen("meteoric_cobaltite_ore")

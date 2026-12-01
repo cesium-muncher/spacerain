@@ -1,0 +1,7 @@
+{
+	"parent": "block/cube_column",
+	"textures": {
+		"end": "spacerain:block/smooth_meteorite",
+		"side": "spacerain:block/meteorite_pillar"
+	}
+}

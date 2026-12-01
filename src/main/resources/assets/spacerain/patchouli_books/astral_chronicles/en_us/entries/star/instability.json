@@ -1,0 +1,31 @@
+{
+  "name": "Instability",
+  "icon": "spacerain:star",
+  "category": "spacerain:star",
+  "advancement": "spacerain:awake",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:solarfield",
+      "text": "Stars have an Instability percentage. Bringing it to 100% will make it go Supernova and turn everything in a roughly 50 block radius to Solarfield."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Instability is slowly gained if a star is: Over 95% Heavy Elements, 100% Heavy Elements, Over 50% Evil, Over 100% Evil, or Over 150% Evil."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:astral_solarfield",
+      "text": "In most cases, you really dont want to do cause a supernova. But, if you really need netherite, Astral Solarfield (The innermost Solarfield of supernovas) can be recycled into Ancient Debris through a process."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:tantalum_hafnium_carbide_powder",
+      "text": "Grind up Astral Solarfield into Refactory Ore, and combine it with 7 Carbon to create Tantalum Hafnium Carbide Powder. Surround the powder around a bone block to create Ancient Debris."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Supernovas deal 200 damage at their center, and divide by 10 for each radius you go away from them."
+    }
+  ]
+}

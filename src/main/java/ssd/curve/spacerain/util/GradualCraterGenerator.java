@@ -76,10 +76,12 @@ public class GradualCraterGenerator {
         supernova_spawn(level, pos, 50);
     }
     public static void supernova_spawn(Level level, BlockPos pos, int radius) {
-        level.setBlockAndUpdate(pos, Blocks.AIR.defaultBlockState());
+
         @Nullable Ship ship = ValkyrienSkies.getShipManagingBlock(level, pos);
         if (ship != null) {
+            level.setBlockAndUpdate(pos, Blocks.AIR.defaultBlockState());
             pos = BlockPos.containing(ValkyrienSkies.positionToWorld(ship, pos.getCenter()));
+
         }
 
 

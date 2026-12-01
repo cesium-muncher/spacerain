@@ -1,0 +1,39 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+
+	"ingredients": [
+		{
+			"item": "spacerain:cobalt_mortar"
+		},
+		{
+			"item": "spacerain:raw_zoltan"
+		},
+		{
+			"item": "spacerain:carbon_powder"
+		},
+		{
+			"item": "spacerain:carbon_powder"
+		},
+		{
+			"item": "spacerain:carbon_powder"
+		},
+		{
+			"item": "spacerain:carbon_powder"
+		},
+		{
+			"item": "spacerain:carbon_powder"
+		},
+		{
+			"item": "spacerain:carbon_powder"
+		},
+		{
+			"item": "spacerain:carbon_powder"
+		}
+	],
+	"result": {
+		"item": "spacerain:tantalum_hafnium_carbide_powder",
+		"count": 1
+	},
+	"show_notification": true
+}

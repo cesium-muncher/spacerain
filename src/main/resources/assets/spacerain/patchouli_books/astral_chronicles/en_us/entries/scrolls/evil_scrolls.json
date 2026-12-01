@@ -1,0 +1,21 @@
+{
+  "name": "Evil Scrolls",
+  "icon": "spacerain:scroll_famine",
+  "category": "spacerain:scrolls",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "These scrolls require Hateful Ink, and take 30 minutes to scribe. Despite appearing simpler than Ancient Scrolls, the Scroll of Awakening is required to create Evil Scrolls."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:awakened_sigil",
+      "text": "Awakened are used for most evil scrolls."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:hateful_ink",
+      "text": "More info on the creation of Hateful Ink can be found in the Star Category."
+    }
+  ]
+}

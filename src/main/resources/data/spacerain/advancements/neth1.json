@@ -1,0 +1,36 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "icon": {
+            "item": "spacerain:tantalum_hafnium_carbide_powder"
+        },
+        "title": {
+            "text": "Quite a Mouthful? What? Dont eat the powder-"
+        },
+        "description": {
+            "text": "Create Tantalum Hafnium Carbide Powder, the precursor to Ancient Debris."
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "tantalum_hafnium_carbide_powder": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": ["spacerain:tantalum_hafnium_carbide_powder"]
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "tantalum_hafnium_carbide_powder"
+        ]
+    ],
+    "parent": "spacerain:star_explode"
+}

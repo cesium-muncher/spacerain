@@ -38,6 +38,10 @@ public class ModCreativeModeTabs {
                 output.accept(ModBlocks.ASTRAL_JEWEL_ORE.get());
                 output.accept(ModBlocks.METEORITE_COBBLE.get());
                 output.accept(ModBlocks.METEORITE_BLOCK.get());
+                output.accept(ModBlocks.METEORITE_BRICKS.get());
+                output.accept(ModBlocks.SMOOTH_METEORITE.get());
+                output.accept(ModBlocks.CHISELED_METEORITE.get());
+                output.accept(ModBlocks.METEORITE_PILLAR.get());
                 output.accept(ModBlocks.MOLTEN_METEORITE_BLOCK.get());
                 output.accept(ModBlocks.FRIGID_METEORITE_BLOCK.get());
                 output.accept(ModBlocks.METEORIC_COPPER_ORE.get());
@@ -81,6 +85,16 @@ public class ModCreativeModeTabs {
                 output.accept(ModBlocks.SOLARFIELD_4.get());
                 output.accept(ModBlocks.SOLARFIELD_5.get());
                 output.accept(ModBlocks.SOLARBED.get());
+                output.accept(ModItems.NETH1.get());
+                output.accept(ModItems.NETH2.get());
+
+
+                output.accept(ModBlocks.STELLAR_BLIGHT.get());
+                output.accept(ModBlocks.STELLAR_JEWEL_ORE.get());
+                output.accept(ModItems.STELLAR_JEWEL.get());
+                output.accept(ModItems.STELLAR_SIGIL.get());
+                output.accept(ModItems.STELLAR_INK.get());
+                output.accept(ModItems.STELLAR_COBALT_OMICRON.get());
             })
             .build());
     public static final RegistryObject<CreativeModeTab> SPACERAIN_SCROLLS_TAB = CREATIVE_MODE_TABS.register("spacerain_scrolls_tab",

@@ -35,14 +35,7 @@ public class StarBlock extends BaseEntityBlock {
         super.onRemove(pState, pLevel, pPos, pNewState, pIsMoving);
     }
 
-    @Override
-    public boolean onDestroyedByPlayer(BlockState state, Level level, BlockPos pos, Player player, boolean willHarvest, FluidState fluid) {
-        if (!player.isCreative()) {
-            GradualCraterGenerator.supernova_spawn(level, pos, 5);
-        }
 
-        return super.onDestroyedByPlayer(state, level, pos, player, willHarvest, fluid);
-    }
 
     @Override
     public InteractionResult use(BlockState pState, Level pLevel, BlockPos pPos, Player pPlayer, InteractionHand pHand, BlockHitResult pHit) {

@@ -95,6 +95,10 @@ public class ModItems {
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> CARBON = ITEMS.register("carbon_powder",
             () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> NETH1 = ITEMS.register("raw_zoltan",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> NETH2 = ITEMS.register("tantalum_hafnium_carbide_powder",
+            () -> new Item(new Item.Properties()));
 
     public static final RegistryObject<Item> MORTAR = ITEMS.register("cobalt_mortar",
             () -> new MortarItem(new Item.Properties()));

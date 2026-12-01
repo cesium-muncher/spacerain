@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"X": {
+			"item": "spacerain:smooth_meteorite"
+		}
+	},
+	"pattern": [
+		"XX",
+		"XX"
+	],
+	"result": {
+		"item": "spacerain:meteorite_bricks",
+		"count": 4
+	},
+	"show_notification": true
+}

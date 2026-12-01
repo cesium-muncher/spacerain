@@ -1,0 +1,29 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "icon": {
+            "item": "spacerain:star"
+        },
+        "title": {
+            "text": "Fusion!"
+        },
+        "description": {
+            "text": "Explode a star in the nether, to create a Nether Star."
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "fusion": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "requirements": [
+        [
+            "fusion"
+        ]
+    ],
+    "parent": "spacerain:star_explode"
+}

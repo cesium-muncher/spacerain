@@ -1,0 +1,23 @@
+{
+  "name": "Creating Stars",
+  "icon": "spacerain:scroll_awaken",
+  "category": "spacerain:star",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:scroll_awaken",
+      "title": "Awakening",
+      "text": "To summon stars, you will need the Ancient Scroll of Awakening. It can be found in Nether Fortresses, or End Cities."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:astral_altar",
+      "text": "The awakening ritual must both be performed at a ritual, and also requires you to survive the Worthiness Check, which requires a totem of undying or another form of survival."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:spectrograph",
+      "text": "The Spectrograph is an essential item. without it, you will only be able to see a star's temperature, which is not very useful. Holding it in your main hand or offhand, will show you any star's Elements, Evil, and Instability."
+    }
+  ]
+}

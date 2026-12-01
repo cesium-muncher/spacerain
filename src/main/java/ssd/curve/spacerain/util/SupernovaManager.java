@@ -14,6 +14,7 @@ import net.minecraft.world.entity.LightningBolt;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.targeting.TargetingConditions;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.EnderEyeItem;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
@@ -162,7 +163,6 @@ public class SupernovaManager {
             int damage = (int) (Math.pow(0.1, dist/radius) * 200); // 200 dmg at 0 blocks, 20 at 1 dist, 2 at 2 dist, 0.2 at 3 dist
             e.hurt(ModDamageSources.causeDmg(level, null, ModDamageSources.SUPERNOVA), damage);
         }
-
     }
     public static void loudassnoise(Level level, BlockPos center) {
         level.playSound(null, center, SoundEvents.LIGHTNING_BOLT_THUNDER, SoundSource.BLOCKS);
@@ -186,9 +186,19 @@ public class SupernovaManager {
             }
 
         }
+    }
+    public static void giveadvancementnether(Level level, BlockPos center, int radius) {
 
+        for (Player e : level.players()) {
+            double dist = center.getCenter().distanceTo(e.position());
+            if (dist < radius * 3) {
+                Advancement metadv = e.getServer().getAdvancements().getAdvancement(new ResourceLocation(Spacerain.MODID, "fusion"));
+                for (String criterion : metadv.getCriteria().keySet()) {
+                    ((ServerPlayer) e).getAdvancements().award(metadv, criterion);
+                }
+            }
 
-
+        }
     }
 
 }

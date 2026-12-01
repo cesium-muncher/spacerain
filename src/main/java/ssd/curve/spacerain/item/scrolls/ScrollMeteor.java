@@ -1,6 +1,7 @@
 package ssd.curve.spacerain.item.scrolls;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
@@ -20,7 +21,13 @@ public class ScrollMeteor extends RitualScrollItem {
     @Override
     public void performRitual(Level level, BlockPos pos, Player player) {
 
-        MeteorGenerator.generateMeteorForRealThisTimeISwear(player);
+
+        if (level.dimension() == Level.OVERWORLD) {
+            MeteorGenerator.generateMeteorForRealThisTimeISwear(player);
+        } else {
+            player.sendSystemMessage(Component.translatable("altar.spacerain.wrong_dim_for_meteor"));
+        }
+
 
 
         //super.performRitual(level, pos, player);

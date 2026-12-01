@@ -13,6 +13,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.ChestBlock;
 import net.minecraft.world.level.block.MagmaBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.FluidState;
@@ -27,9 +28,12 @@ public class MoltenMeteorite extends MagmaBlock {
     @Override
     public void randomTick(BlockState pState, ServerLevel pLevel, BlockPos pPos, RandomSource pRandom) {
 
-        pLevel.playSound(null, pPos, SoundEvents.FIRE_EXTINGUISH, SoundSource.BLOCKS);
-        pLevel.sendParticles(ParticleTypes.CLOUD, pPos.getX(), pPos.getY(), pPos.getZ(), 5, 0.125, 0.125, 0.125, 0.2);
-        pLevel.setBlockAndUpdate(pPos, ModBlocks.METEORITE_BLOCK.get().defaultBlockState());
+        if (pLevel.dimension() != Level.NETHER) {
+            pLevel.playSound(null, pPos, SoundEvents.FIRE_EXTINGUISH, SoundSource.BLOCKS);
+            pLevel.sendParticles(ParticleTypes.CLOUD, pPos.getX(), pPos.getY(), pPos.getZ(), 5, 0.125, 0.125, 0.125, 0.2);
+            pLevel.setBlockAndUpdate(pPos, ModBlocks.METEORITE_BLOCK.get().defaultBlockState());
+        }
+
 
 
         //super.randomTick(ModBlocks.METEORITE_BLOCK.get().defaultBlockState(), pLevel, pPos, pRandom);

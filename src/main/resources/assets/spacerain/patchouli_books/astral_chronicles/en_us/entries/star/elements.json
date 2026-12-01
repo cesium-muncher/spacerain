@@ -1,0 +1,22 @@
+{
+  "name": "Elements",
+  "icon": "spacerain:light_elements",
+  "category": "spacerain:star",
+  "advancement": "spacerain:awake",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Elements are fused within stars. There are 4 types. Light, Medium, Heavy, and Exotic. Right-Clicking stars with any element item will put it into the star. A star can have a maximum of 100 of each element type."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:cobalt_mortar",
+      "text": "The first 2 elements are made using powders. Grinding Coal, or Meteorite blocks gives Carbon and Beryllium for Light. Grinding Sand, Gravel, or Stone, gives Silicon for Medium."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "spacerain:light_elements",
+      "text": "Light elements turn into Medium elements, which then turn into Heavy elements. Heavy elements can be extracted and turned back into iron. Exotic elements are explained in the Products section."
+    }
+  ]
+}

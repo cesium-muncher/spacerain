@@ -25,6 +25,10 @@
 
   "block.spacerain.meteorite_cobble": "Meteorite Cobble",
   "block.spacerain.meteorite_block": "Meteorite Block",
+  "block.spacerain.meteorite_bricks": "Meteorite Bricks",
+  "block.spacerain.meteorite_pillar": "Meteorite Pillar",
+  "block.spacerain.smooth_meteorite": "Smooth Meteorite Block",
+  "block.spacerain.chiseled_meteorite": "Chiseled Meteorite",
   "block.spacerain.molten_meteorite_block": "Molten Meteorite Block",
   "block.spacerain.frigid_meteorite_block": "Frigid Meteorite Block",
 
@@ -54,6 +58,8 @@
   "item.spacerain.carbon_powder": "Carbon Powder",
   "item.spacerain.silicon_powder": "Silicon Powder",
   "item.spacerain.cobalt_mortar": "Cobalt Mortar",
+  "item.spacerain.tantalum_hafnium_carbide_powder": "Tantalum Hafnium Carbide Powder",
+  "item.spacerain.raw_zoltan": "Ceramic Refactory Ore",
 
   "block.spacerain.solarfield": "Solarfield",
   "block.spacerain.shimmering_solarfield": "Shimmering Solarfield",
@@ -78,6 +84,8 @@
   "death.attack.supernova": "%s was reduced to ash in a supernova",
 
   "tooltip.scroll_info_text": "Ritual Requirements:",
+  "tooltip.stel_omicr_1": "§cDeals 20 thousand damage on hit.",
+  "tooltip.stel_omicr_2": "§cSummons a 15-block radius supernova from up to 50 blocks away on right click.",
   "altar.spacerain.need_scroll": "§6Rituals need instructions. Seek out ancient scrolls.",
   "altar.spacerain.need_items": "§6You lack the material components for this ritual.",
   "altar.spacerain.need_catalyst": "§6This ritual requires a Cobalt Catalyst.",
@@ -90,6 +98,7 @@
   "altar.spacerain.blight": "§cDestroy.",
   "altar.spacerain.atomic_self": "§6This ritual will not let you cast it on yourself.",
   "altar.spacerain.notarget": "§6This ritual requires a target.",
+  "altar.spacerain.wrong_dim_for_meteor": "§6Meteors cannot find you here.",
 
 
   "star.spacerain.element.light": "Light Elements: ",
