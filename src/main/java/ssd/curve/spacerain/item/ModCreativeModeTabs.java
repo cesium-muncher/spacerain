@@ -95,6 +95,11 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.STELLAR_SIGIL.get());
                 output.accept(ModItems.STELLAR_INK.get());
                 output.accept(ModItems.STELLAR_COBALT_OMICRON.get());
+
+
+                output.accept(ModBlocks.NETH_MDB.get());
+                output.accept(ModBlocks.END_MDB.get());
+                output.accept(ModBlocks.MGEBLOCK.get());
             })
             .build());
     public static final RegistryObject<CreativeModeTab> SPACERAIN_SCROLLS_TAB = CREATIVE_MODE_TABS.register("spacerain_scrolls_tab",

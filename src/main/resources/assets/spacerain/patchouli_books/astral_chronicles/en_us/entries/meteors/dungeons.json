@@ -1,0 +1,19 @@
+{
+  "name": "Meteorite Dungeons",
+  "icon": "spacerain:nether_meteor_dungeon_block",
+  "category": "spacerain:meteors",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "nether_meteor_dungeon_block",
+      "title": "Nether Dungeons",
+      "text": "In the nether, you can sometimes find Meteorite Dungeons, as small meteorite block boxes. Within them, is some meteoric gold, molten meteorite blocks, and a Dungeon Core. Breaking the dungeon core will spawn mobs, but will also drop some loot. Nether dungeons have a 33% chance of dropping the Ancient Awakening Scroll."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "end_meteor_dungeon_block",
+      "title": "End Dungeons",
+      "text": "Similarly to nether dungeons, End dungeons spawn across end islands, but they are instead more open instead of closed boxes. The End Dungeon Core will drop Awakening, Stellaris, and Ink Stellarization scrolls."
+    }
+  ]
+}

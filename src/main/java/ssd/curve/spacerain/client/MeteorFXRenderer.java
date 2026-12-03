@@ -41,6 +41,7 @@ public class MeteorFXRenderer {
                 Color pcol3 = new Color(5, 5, 5);
 
                 Level l = Minecraft.getInstance().level;
+                
                 WorldParticleBuilder.create(LodestoneParticleRegistry.SPARKLE_PARTICLE)
                         .setScaleData(GenericParticleData.create(12, 0).build())
                         .enableNoClip()

@@ -67,6 +67,8 @@
   "block.spacerain.blazing_solarfield": "Blazing Solarfield",
   "block.spacerain.astral_solarfield": "Astral Solarfield",
   "block.spacerain.solarbed": "Solarbed",
+  "block.spacerain.nether_meteor_dungeon_block": "Meteor Dungeon Core",
+  "block.spacerain.end_meteor_dungeon_block": "Meteor Dungeon Core",
 
   "block.spacerain.stellar_jewel_ore": "Stellar Jewel Ore",
   "item.spacerain.stellar_jewel": "Stellar Jewel",
@@ -83,6 +85,8 @@
   "death.attack.unworthy": "%s was not worthy",
   "death.attack.supernova": "%s was reduced to ash in a supernova",
 
+
+  "tooltip.scribing_table": "§6Place Parchment in the top slot, and any type of Ink in the side slot to scribe a scroll.",
   "tooltip.scroll_info_text": "Ritual Requirements:",
   "tooltip.stel_omicr_1": "§cDeals 20 thousand damage on hit.",
   "tooltip.stel_omicr_2": "§cSummons a 15-block radius supernova from up to 50 blocks away on right click.",

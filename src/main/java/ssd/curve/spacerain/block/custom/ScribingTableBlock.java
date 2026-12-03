@@ -9,6 +9,9 @@ import net.minecraft.world.MenuProvider;
 import net.minecraft.world.SimpleMenuProvider;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.AbstractContainerMenu;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.BaseEntityBlock;
 import net.minecraft.world.level.block.Block;
@@ -24,6 +27,8 @@ import ssd.curve.spacerain.block.entity.ModBlockEntities;
 import ssd.curve.spacerain.block.entity.ScribingTableBlockEntity;
 import ssd.curve.spacerain.block.entity.StarBlockEntity;
 import ssd.curve.spacerain.client.ScribingTableMenu;
+
+import java.util.List;
 
 public class ScribingTableBlock extends BaseEntityBlock {
 
@@ -82,5 +87,10 @@ public class ScribingTableBlock extends BaseEntityBlock {
 
         return createTickerHelper(pBlockEntityType, ModBlockEntities.SCRIBING_TABLE_BE.get(),
                 (pLevel1, pPos, pState1, pBlockEntity) -> pBlockEntity.tick(pLevel1, pPos, pState1));
+    }
+
+    public void appendHoverText(ItemStack pStack, @Nullable BlockGetter pLevel, List<Component> pTooltip, TooltipFlag pFlag) {
+        pTooltip.add(Component.translatable("tooltip.scribing_table"));
+        super.appendHoverText(pStack, pLevel, pTooltip, pFlag);
     }
 }

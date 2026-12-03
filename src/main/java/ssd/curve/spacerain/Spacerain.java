@@ -56,7 +56,6 @@ public class Spacerain {
         ModBlocks.register(modEventBus);
         ModCreativeModeTabs.register(modEventBus);
         ModSounds.register(modEventBus);
-        ModLodestoneParticles.register(modEventBus);
 
         ValkyrienSkiesMod.getApi().registerAttachment(MeteorListenerAttachment.class);
 

@@ -1,13 +1,20 @@
 package ssd.curve.spacerain.block.custom;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.FluidState;
+import org.jetbrains.annotations.Nullable;
+
+import java.util.List;
 
 public class NethDungeonBlock extends Block {
 
@@ -61,5 +68,9 @@ public class NethDungeonBlock extends Block {
 
     public int qrn(int min, int max) {
         return (int) (Math.random() * (max - min + 1)) + min;
+    }
+    public void appendHoverText(ItemStack pStack, @Nullable BlockGetter pLevel, List<Component> pTooltip, TooltipFlag pFlag) {
+        pTooltip.add(Component.literal("Unobtainable"));
+        super.appendHoverText(pStack, pLevel, pTooltip, pFlag);
     }
 }
