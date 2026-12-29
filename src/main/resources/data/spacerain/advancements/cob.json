@@ -27,6 +27,11 @@
             }
         }
     },
+    "rewards": {
+        "loot": [
+            "spacerain:grantpatchbook"
+        ]
+    },
     "requirements": [
         [
             "cob"
